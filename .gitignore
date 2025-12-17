@@ -1,0 +1,75 @@
+# ================================
+# Unity generated folders
+# ================================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# ================================
+# Visual Studio / VS Code
+# ================================
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+
+# ================================
+# Rider
+# ================================
+.idea/
+
+# ================================
+# OS generated files
+# ================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ================================
+# Unity meta cache
+# ================================
+*.pidb
+*.booproj
+*.svd
+*.user
+*.userprefs
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.unityproj
+*.userprefs
+
+# ================================
+# Crash reports
+# ================================
+sysinfo.txt
+
+# ================================
+# Build artifacts
+# ================================
+*.apk
+*.aab
+*.unitypackage
+
+# ================================
+# Addressables / AssetBundles
+# ================================
+AssetBundles/
+AddressableAssetsData/*/*.bin*
+
+# ================================
+# JetBrains Rider plugin
+# ================================
+.idea/
+
+# ================================
+# Others
+# ================================
+*.log
