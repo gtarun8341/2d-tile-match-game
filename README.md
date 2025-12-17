@@ -134,6 +134,8 @@ and progress through all levels to win the game.
 
 ### 1. Path-Based Tile Matching
 
+Searched google and found bfs is best for this multi turn games.
+
 Implementing multi-turn path validation without passing through other tiles
 was challenging. This was solved using a **Breadth-First Search (BFS)** based
 algorithm that only allows traversal through empty cells.
@@ -148,4 +150,4 @@ exists.
 
 ## Repository Link
 
-**GitHub Repository:**
+https://github.com/gtarun8341/2d-tile-match-game.git
